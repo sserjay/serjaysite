@@ -1,12 +1,13 @@
 import { EDUCATION_DATA } from "@/config/education.data";
 import Container from "../shared/container";
 import Heading from "../shared/heading";
+import Link from "next/link";
 
 export default function Education() {
   return (
     <section id="education" className="py-16">
       <Container>
-        <Heading title="Where I've studied." subtitle="05 / Education" />
+        <Heading title="Always learning." subtitle="05 / Education" />
 
         <div>
           {EDUCATION_DATA.map((education) => (
@@ -16,18 +17,18 @@ export default function Education() {
             >
               {/* Left column */}
               <div>
-                <p className="mb-1 font-mono text-sm tracking-wider">
+                <p className="mb-1 font-mono tracking-wider">
                   {education.period}
                 </p>
 
-                <p className="font-mono text-sm text-muted-foreground">
+                <p className="font-mono text-muted-foreground">
                   {education.institution}
                 </p>
               </div>
 
               {/* Right column */}
               <div>
-                <h3 className="mb-3 text-xl font-medium">{education.degree}</h3>
+                <h3 className="mb-2 text-xl font-medium">{education.degree}</h3>
 
                 {education.grade && (
                   <p className="mb-3 text-muted-foreground">
@@ -46,14 +47,14 @@ export default function Education() {
                 )}
 
                 {education.credentialUrl && (
-                  <a
+                  <Link
                     href={education.credentialUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
                   >
                     View credential
-                  </a>
+                  </Link>
                 )}
               </div>
             </article>

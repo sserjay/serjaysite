@@ -4,7 +4,7 @@ import Heading from "../shared/heading";
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-16">
+    <section id="experience" className="py-16 bg-secondary">
       <Container>
         <Heading title="Where I've been." subtitle="04 / Experience" />
 
@@ -16,7 +16,7 @@ export default function Experience() {
             >
               {/* Experience details */}
               <div>
-                <p className="mb-2 font-mono text-sm uppercase tracking-wider text-muted-foreground">
+                <p className="mb-2 font-mono tracking-wider text-muted-foreground">
                   {exp.period}
                 </p>
 
