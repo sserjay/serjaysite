@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="pb-4">
+    <footer id="contact" className="pb-20 md:pb-4">
       <Container>
         <div className="bg-secondary border p-8 lg:p-12 xl:p-16 rounded-2xl">
           <div className="relative">
@@ -52,7 +52,7 @@ export default function Footer() {
               ))}
             </div>
 
-            <div className="border-t pt-8 flex items-center justify-between">
+            <div className="border-t pt-8 flex flex-col sm:flex-row items-center gap-2 text-center md:text-start justify-between">
               <p className="text-muted-foreground text-sm font-medium font-mono tracking-wide">
                 Designed and developed by Serjay Antsibor.
               </p>
