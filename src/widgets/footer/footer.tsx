@@ -11,9 +11,6 @@ export default function Footer() {
         <div className="bg-secondary border p-8 lg:p-12 xl:p-16 rounded-2xl">
           <div className="relative">
             <div className="mb-8">
-              <span className="text-muted-foreground uppercase font-mono text-sm tracking-widest block mb-2">
-                09 / Contact
-              </span>
               <h2 className="text-4xl lg:text-5xl font-bold tracking-wide mb-4">
                 Let&apos;s build something meaningful.
               </h2>
@@ -56,7 +53,11 @@ export default function Footer() {
               <p className="text-muted-foreground text-sm font-medium font-mono tracking-wide">
                 Designed and developed by Serjay Antsibor.
               </p>
-              <Button variant="link" asChild>
+              <Button
+                variant="link"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+                asChild
+              >
                 <Link href="#top">
                   Back to Top <ArrowUp />
                 </Link>
