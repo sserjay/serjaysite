@@ -20,7 +20,7 @@ export default function Footer() {
                 want to connect? I&apos;d love to hear from you.
               </p>
               <Button className="px-6 py-5 w-full lg:w-fit" asChild>
-                <Link href="/">
+                <Link href="mailto:serhiinote@gmail.com">
                   <Send />
                   Start a conversation
                 </Link>

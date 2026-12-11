@@ -2,6 +2,8 @@ import { EDUCATION_DATA } from "@/config/education.data";
 import Container from "../shared/container";
 import Heading from "../shared/heading";
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { Button } from "../ui/button";
 
 export default function Education() {
   return (
@@ -47,14 +49,19 @@ export default function Education() {
                 )}
 
                 {education.credentialUrl && (
-                  <Link
-                    href={education.credentialUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+                  <Button
+                    variant="link"
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    asChild
                   >
-                    View credential
-                  </Link>
+                    <Link
+                      href={education.credentialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View credential <ArrowUpRight />
+                    </Link>
+                  </Button>
                 )}
               </div>
             </article>
